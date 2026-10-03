@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-db12076226.bmq1y.cn/sitemap.xml
